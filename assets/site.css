@@ -218,3 +218,12 @@ footer nav{display:flex;gap:18px;flex-wrap:wrap}
 .hero-band .tag{color:#fff;text-shadow:0 3px 0 rgba(91,33,182,.5)}
 .hero-band .sub{color:rgba(255,255,255,.93)}
 .hero-band .where,.where.on-dark{background:rgba(255,255,255,.18);border:2px solid rgba(255,255,255,.55);color:#fff;box-shadow:none}
+
+/* Episodes live (2026-12-19): YouTube labels are links now */
+a.where{text-decoration:none;color:inherit;cursor:pointer;transition:transform .15s ease}
+a.where:hover{transform:translateY(-2px)}
+.world .series a.where.on-dark{color:#fff;text-decoration:none}
+.eps{list-style:none;margin:0 0 22px;padding:0;display:grid;gap:8px}
+.eps a{display:flex;align-items:center;gap:12px;padding:10px 16px;border-radius:14px;background:rgba(255,255,255,.18);border:2px solid rgba(255,255,255,.55);color:#fff;text-decoration:none;font-weight:800;transition:transform .15s ease,background .15s ease}
+.eps a:hover{transform:translateY(-2px);background:rgba(255,255,255,.28)}
+.eps .n{font-size:.8rem;letter-spacing:.04em;text-transform:uppercase;background:#fff;color:var(--purple);border-radius:999px;padding:3px 10px}
